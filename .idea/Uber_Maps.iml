@@ -16,5 +16,10 @@
         <SOURCES />
       </library>
     </orderEntry>
+    <orderEntry type="library" name="Maven: org.springframework:spring-web:6.1.10" level="project" />
+    <orderEntry type="library" name="Maven: org.springframework:spring-context:6.1.10" level="project" />
+    <orderEntry type="library" name="Maven: org.springframework.data:spring-data-redis:3.2.7" level="project" />
+    <orderEntry type="library" name="Maven: org.springframework.data:spring-data-commons:3.2.7" level="project" />
+    <orderEntry type="library" name="Maven: org.springframework:spring-beans:6.1.10" level="project" />
   </component>
 </module>
