@@ -2,25 +2,8 @@
 <module type="JAVA_MODULE" version="4">
   <component name="NewModuleRootManager" inherit-compiler-output="true">
     <exclude-output />
-    <content url="file://$MODULE_DIR$">
-      <sourceFolder url="file://$MODULE_DIR$/location-service/src/main/java" isTestSource="false" />
-    </content>
+    <content url="file://$MODULE_DIR$" />
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
-    <orderEntry type="module-library" scope="PROVIDED">
-      <library>
-        <CLASSES>
-          <root url="jar://$MODULE_DIR$/lib/lombok-1.18.42.jar!/" />
-        </CLASSES>
-        <JAVADOC />
-        <SOURCES />
-      </library>
-    </orderEntry>
-    <orderEntry type="library" name="Maven: org.springframework:spring-web:6.1.10" level="project" />
-    <orderEntry type="library" name="Maven: org.springframework:spring-context:6.1.10" level="project" />
-    <orderEntry type="library" name="Maven: org.springframework.data:spring-data-redis:3.2.7" level="project" />
-    <orderEntry type="library" name="Maven: org.springframework.data:spring-data-commons:3.2.7" level="project" />
-    <orderEntry type="library" name="Maven: org.springframework:spring-beans:6.1.10" level="project" />
-    <orderEntry type="library" name="Maven: io.lettuce:lettuce-core:6.3.2.RELEASE" level="project" />
   </component>
 </module>

@@ -2,5 +2,7 @@
 <project version="4">
   <component name="Encoding">
     <file url="file://$PROJECT_DIR$/location-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/matching-service/matching-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ride-service/ride-service/src/main/java" charset="UTF-8" />
   </component>
 </project>

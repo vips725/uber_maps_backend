@@ -72,6 +72,5 @@ public class LocationService {
     public void removeDriver(String driverId){
         log.info("Removing Driver: {}" , driverId);
         redisTemplate.opsForGeo().remove(DRIVERS_GEO_KEY , driverId);
-        
     }
 }
