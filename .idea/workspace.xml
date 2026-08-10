@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c0cf375d-362c-478e-b8b6-9ba953fa21d7" name="Changes" comment="" />
+    <list default="true" id="c0cf375d-362c-478e-b8b6-9ba953fa21d7" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/ride-service/ride-service/src/main/java/com/Uber/ride_service/dto/RideResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/ride-service/ride-service/src/main/java/com/Uber/ride_service/dto/RideResponse.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
