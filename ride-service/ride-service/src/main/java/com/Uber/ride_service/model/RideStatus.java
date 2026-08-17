@@ -10,3 +10,4 @@ public enum RideStatus {
     COMPLETED,
     CANCELLED
 }
+
